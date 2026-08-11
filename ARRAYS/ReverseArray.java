@@ -1,4 +1,5 @@
 package ARRAYS;
+// import java.util.Collections;
 class ReverseArray {
     static void reverseArray(int arr[]) {
         int n = arr.length;
@@ -10,7 +11,7 @@ class ReverseArray {
             l++;r--;
         }
 
-        // OR
+        // OR using single pointer
         for(int i=0;i<n/2;i++){
             int temp = arr[i];
             arr[i] = arr[n-i-1];
@@ -21,16 +22,16 @@ class ReverseArray {
         int[] temp = new int[n];
         for (int i = 0; i < n; i++)
             temp[i] = arr[n - i - 1];
+        // another way
+        // int idx=0;
+        // for(int i=n-1;i>=0;i--){
+        //     temp[idx++] = arr[i];
+        // }
         // Copy elements back to original array
         for (int i = 0; i < n; i++)
             arr[i] = temp[i];
 
         // OR
-        // import java.util.ArrayList;
-        // import java.util.Arrays;
-        // import java.util.Collections;
-        // import java.util.List;
-
         // Collections.reverse(arr);
     }
 

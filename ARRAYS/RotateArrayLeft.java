@@ -15,13 +15,13 @@ public class RotateArrayLeft {
         reverse(arr,k,n-1);
         reverse(arr,0,n-1);
 
-        //Using formula (i+k)%n
-        // int[] temp = nums.clone();
-        // int n = nums.length;
-        // k = k%n;
+        // OR
+        // int temp[] = new int[n];
         // for(int i=0;i<n;i++){
-        //     nums[i] = temp[(i+k)%n];
-        //     temp[(i+n-d)%n] = arr[i]; //Here is another way
+        //     arr[i] = temp[(i+k)%n];
+        // }
+        // for(int i=0;i<n;i++){
+        //     arr[i] = temp[i];
         // }
 
         //My approach using ArrayList

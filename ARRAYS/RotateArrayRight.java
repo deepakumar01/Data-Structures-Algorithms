@@ -15,13 +15,14 @@ public class RotateArrayRight {
         reverse(arr,n-k,n-1);
         reverse(arr,0,n-1);
         
-    //Using formula (i+k)%n
-    // int[] temp = nums.clone();
-    //     int n = nums.length;
-    //     k = k%n;
-    //     for(int i=0;i<n;i++){
-    //         nums[(i+k)%n] = temp[i];
-    //     }
+        // OR
+        // int[] temp = new int[n];
+        // for(int i=0;i<n;i++){
+        //     temp[(i+k)%n] = nums[i];
+        // }
+        // for(int i=0;i<n;i++){
+        //     nums[i] = temp[i];
+        // }
     }
 
     public static void main(String[] args) {
