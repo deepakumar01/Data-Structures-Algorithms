@@ -5,7 +5,7 @@ public class UnionTwoSortedArrays2 {
 
     static int[] unionArray(int[] nums1, int[] nums2) {
 
-        //Using ArrayList
+        // Using ArrayList
         ArrayList<Integer> list = new ArrayList<>();
         int i = 0, j = 0;
         while (i < nums1.length && j < nums2.length) {
@@ -40,7 +40,7 @@ public class UnionTwoSortedArrays2 {
         }
         return ans;
 
-        //Using simple array
+        // Using simple array
         // int m = nums1.length;
         // int n = nums2.length;
         // int[] temp = new int[m + n];
@@ -77,7 +77,7 @@ public class UnionTwoSortedArrays2 {
         // }
         // return ans;
 
-        //My approach using duplicated elements array
+        // My approach by removing duplicated elements array
         // int n1 = nums1.length;
         // int n2 = nums2.length;
         // int i=0,j=0;

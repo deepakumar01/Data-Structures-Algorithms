@@ -1,9 +1,30 @@
 package ARRAYS;
 import java.util.ArrayList;
 import java.util.Arrays;
-public class MergeSortedArray {
+public class MergeSortedArrayLeetcode {
 
     public static void merge(int[] nums1, int m, int[] nums2, int n) {
+
+        int idx=m+n-1;
+        int i=m-1;
+        int j=n-1;
+        while(i>=0 && j>=0){
+            if(nums1[i]>=nums2[j]){
+                nums1[idx--]=nums1[i--];
+            }
+            else{
+                nums1[idx--]=nums2[j--];
+            }
+        }
+        // does not require
+        // while(i>=0){
+        //     nums1[idx--]=nums1[i--];
+        // }
+        
+        // Copy remaining elements from nums2
+        while(j>=0){
+            nums1[idx--]=nums2[j--];
+        }
 
         //With extra space using array
         // int[] temp = new int[m+n];
@@ -58,41 +79,6 @@ public class MergeSortedArray {
         // int idx = 0;
         // for(int nums:list){
         //     nums1[idx++] = nums;
-        // }
-
-        int left = m - 1;
-        int right = 0;
-        while (left >= 0 && right < n) {
-            if (nums1[left] > nums2[right]) {
-                int temp = nums1[left];
-                nums1[left] = nums2[right];
-                nums2[right] = temp;
-                left--;right++;
-            } else {
-                break;
-            }
-        }
-        // Sort the valid parts of both arrays
-        Arrays.sort(nums1, 0, m);
-        Arrays.sort(nums2);
-        // Put nums2 elements into the empty spaces of nums1
-        for (int i = 0; i < n; i++) {
-            nums1[m + i] = nums2[i];
-        }
-
-        //Optimal approach using three pointer approach
-        // int i = m - 1;
-        // int j = n - 1;
-        // int k = m + n - 1;
-        // while (i >= 0 && j >= 0) {
-        //     if (nums1[i] > nums2[j]) {
-        //         nums1[k--] = nums1[i--];
-        //     } else {
-        //         nums1[k--] = nums2[j--];
-        //     }
-        // }
-        // while (j >= 0) {
-        //     nums1[k--] = nums2[j--];
         // }
     }
 
