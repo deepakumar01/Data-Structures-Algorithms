@@ -9,7 +9,6 @@ public class LongestSubarrayWithSumK {
         // Better approach using HashMap and PrefixSum for only Postive numbers
         // Optimal approach for Positive and negative numbers
         
-
         // Optimal approach using Two pointers works only for Positive numbers
         // int i=0,j=0;
         // int n = nums.length;
