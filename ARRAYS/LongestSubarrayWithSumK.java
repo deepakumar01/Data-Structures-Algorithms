@@ -6,10 +6,11 @@ public class LongestSubarrayWithSumK {
 
     public static int longestSubarray(int[] nums, int k) {
 
-        // This is Better approach using HashMap and PrefixSum for only Postive numbers
+        // This is Better approach using HashMap and PrefixSum for only Postive numbers and zeros
         // This is Optimal approach for Positive and negative numbers
+
         
-        // Optimal approach using Two pointers works only for Positive numbers
+        // Optimal approach using Two pointers works only for Positive numbers and zeros
         // int i=0,j=0;
         // int n = nums.length;
         // int len = 0;

@@ -14,6 +14,12 @@ public class RotateArrayRight {
         reverse(arr,0,n-k-1);
         reverse(arr,n-k,n-1);
         reverse(arr,0,n-1);
+
+        // Reversing order matters 
+        // For right rotation by k, use:
+        // reverse(whole array)
+        // reverse(first k elements)
+        // reverse(remaining elements)
         
         // OR
         // int[] temp = new int[n];
