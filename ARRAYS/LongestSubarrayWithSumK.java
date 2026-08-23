@@ -8,7 +8,26 @@ public class LongestSubarrayWithSumK {
 
         // This is Better approach using HashMap and PrefixSum for only Postive numbers and zeros
         // This is Optimal approach for Positive and negative numbers
-
+        HashMap<Integer, Integer> map = new HashMap<>();
+        int prefixSum = 0;
+        int maxLen = 0;
+        for (int i = 0; i < nums.length; i++) {
+            prefixSum += nums[i];
+            // Subarray from index 0 to i
+            if (prefixSum == k) {
+                maxLen = i + 1;
+            }
+            // If prefixSum - k existed before,
+            // the subarray between that index + 1 and i has sum k
+            if (map.containsKey(prefixSum - k)) {
+                maxLen = Math.max(maxLen, i - map.get(prefixSum - k));
+            }
+            // Store only the first occurrence to maximize length
+            if (!map.containsKey(prefixSum)) {
+                map.put(prefixSum, i);
+            }
+        }
+        return maxLen;
         
         // Optimal approach using Two pointers works only for Positive numbers and zeros
         // int i=0,j=0;
@@ -59,28 +78,6 @@ public class LongestSubarrayWithSumK {
         //     }
         // }
         // return len;
-
-        // Using HashMap
-        // HashMap<Integer, Integer> map = new HashMap<>();
-        // int sum = 0;
-        // int maxLength = 0;
-        // for (int i = 0; i < nums.length; i++) {
-        //     sum += nums[i];
-        //     // If the entire subarray from 0 to i has sum k
-        //     if (sum == k) {
-        //         maxLength = i + 1;
-        //     }
-        //     // Store the first occurrence of the prefix sum
-        //     if (!map.containsKey(sum)) {
-        //         map.put(sum, i);
-        //     }
-        //     // Check if there is a previous prefix sum = sum - k
-        //     if (map.containsKey(sum - k)) {
-        //         int length = i - map.get(sum - k);
-        //         maxLength = Math.max(maxLength, length);
-        //     }
-        // }
-        // return maxLength;
     }
 
     public static void main(String[] args) {
