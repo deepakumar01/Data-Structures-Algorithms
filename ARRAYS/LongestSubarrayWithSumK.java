@@ -1,7 +1,5 @@
 package ARRAYS;
-
 import java.util.HashMap;
-
 public class LongestSubarrayWithSumK {
 
     public static int longestSubarray(int[] nums, int k) {
@@ -79,7 +77,7 @@ public class LongestSubarrayWithSumK {
         // }
         // return len;
     }
-
+    
     public static void main(String[] args) {
         int[] nums = {1, 2, 3, 1, 1, 1, 1};
         int k = 3;
