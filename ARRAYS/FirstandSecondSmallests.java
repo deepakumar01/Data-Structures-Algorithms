@@ -1,4 +1,3 @@
-package ARRAYS;
 import java.util.ArrayList;
 public class FirstandSecondSmallests {
     public static ArrayList<Integer> minAnd2ndMin(int[] arr) {

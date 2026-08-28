@@ -1,4 +1,3 @@
-package ARRAYS;
 class AddingOneToArray {
     static int[] addOne(int[] arr) {
         int n = arr.length;

@@ -1,4 +1,3 @@
-package ARRAYS;
 class MaxConsecutiveOnes{
     static int maxConsecutiveOnes(int[] nums) {
         int count = 0;

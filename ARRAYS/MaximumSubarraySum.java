@@ -1,4 +1,3 @@
-package ARRAYS;
 public class MaximumSubarraySum {
     static int maxSubarraySum(int[] arr) {
         int sum = 0;

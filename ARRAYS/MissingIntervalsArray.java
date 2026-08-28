@@ -1,4 +1,3 @@
-package ARRAYS;
 import java.util.*;
 class MissingIntervalsArray {
     static List<List<Integer>> missingRanges(int[] arr, int lower, int upper) {

@@ -1,4 +1,3 @@
-package ARRAYS;
 import java.util.ArrayList;
 import java.util.Arrays;
 class AlternatePositiveNegative {

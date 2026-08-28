@@ -1,4 +1,3 @@
-package ARRAYS;
 import java.util.HashMap;
 public class LongestSubarrayWithSumK {
 

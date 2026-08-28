@@ -1,5 +1,3 @@
-package ARRAYS;
-
 // import java.util.HashMap;
 // import java.util.Map;
 

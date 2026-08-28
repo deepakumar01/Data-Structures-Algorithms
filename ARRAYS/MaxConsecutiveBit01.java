@@ -1,4 +1,3 @@
-package ARRAYS;
 
 class MaxConsecutiveBit01{
     static int maxConsecBits(int[] arr) {

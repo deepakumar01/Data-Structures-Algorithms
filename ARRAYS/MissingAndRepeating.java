@@ -1,5 +1,3 @@
-package ARRAYS;
-
 import java.util.ArrayList;
 
 class MissingAndRepeating {
