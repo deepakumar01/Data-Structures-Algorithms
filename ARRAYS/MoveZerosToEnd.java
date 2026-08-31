@@ -1,4 +1,3 @@
-package ARRAYS;
 class GfG {
     static void pushZerosToEnd(int[] arr) {
         int count = 0;

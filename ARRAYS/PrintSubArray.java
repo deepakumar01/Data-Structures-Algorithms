@@ -1,4 +1,3 @@
-package ARRAYS;
 class PrintSubArray {
     static void printSubArray(int[] arr){
         int n = arr.length;

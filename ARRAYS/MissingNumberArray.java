@@ -1,5 +1,3 @@
-package ARRAYS;
-
 class Solution {
     public static int missingNum(int arr[]) {
         // Using XOR Operation
