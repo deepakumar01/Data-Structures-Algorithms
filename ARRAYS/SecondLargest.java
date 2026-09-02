@@ -1,4 +1,3 @@
-package ARRAYS;
 class SecondLargest {
     static int getSecondLargest(int[] arr) {
         int n = arr.length;

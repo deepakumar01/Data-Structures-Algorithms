@@ -1,4 +1,3 @@
-package ARRAYS;
 class SumOfSubArrays{
     static int subarraySum(int[] arr) {
         int n = arr.length;

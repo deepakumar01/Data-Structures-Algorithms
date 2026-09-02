@@ -1,4 +1,3 @@
-package ARRAYS;
 public class RotateArrayRight {
     static void reverse(int[] arr, int a, int b){
         while(a<b){

@@ -1,11 +1,9 @@
-package ARRAYS;
 import java.util.ArrayList;
 // import java.util.Collections;
 // import java.util.HashMap;
 // import java.util.Collections;
 // import java.util.HashSet;
 // import java.util.HashMap;
-
 public class UnionTwoSortedArrays {
     public static ArrayList<Integer> findUnion(int[] a, int[] b) {
         ArrayList<Integer> list = new ArrayList<>();
@@ -122,7 +120,6 @@ public class UnionTwoSortedArrays {
         // }
         // return list;
     }
-
     public static void main(String[] args) {
         int[] a = {1, 2, 3, 4, 5};
         int[] b = {1, 2, 3, 6, 7};

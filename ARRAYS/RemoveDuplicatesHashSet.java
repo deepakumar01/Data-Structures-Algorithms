@@ -11,8 +11,6 @@ class RemoveDuplicatesHashSet {
             }
         }
         return list;
-
-
     }
     public static void main(String[] args) {
     int[] arr = {1, 2, 2, 3, 1, 4, 3, 5, 5, 4, 2};

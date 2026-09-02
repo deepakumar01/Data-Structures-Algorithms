@@ -1,4 +1,3 @@
-package ARRAYS;
 class ThirdLargest {
     static int thirdLargest(int[] arr) {
         int n = arr.length;
@@ -19,7 +18,6 @@ class ThirdLargest {
         }
         return third;
     }
-
     public static void main(String[] args) {
         int[] arr = {2, 4, 1, 3, 5};
         System.out.println(thirdLargest(arr));

@@ -1,4 +1,3 @@
-package ARRAYS;
 class WaveArray {
     static void sortInWave(int arr[]){
         int n = arr.length;
@@ -24,7 +23,6 @@ class WaveArray {
             arr[i+1] = temp;
         }
     }
-    
     public static void main(String args[]){
         int arr[] = {1, 2, 3, 4, 5};
         sortInWave(arr);

@@ -19,7 +19,6 @@ class MissingIntervalsArray {
         }
         return list;
     }
-
     public static void main(String[] args) {
         int lower = 10;
         int upper = 50;

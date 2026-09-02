@@ -1,4 +1,3 @@
-package ARRAYS;
 public class SortedAndRotatedArray {
     public boolean check(int[] nums) {
         int count = 0;
@@ -38,7 +37,6 @@ public class SortedAndRotatedArray {
         // }
         // return false;
     }
-
     public static void main(String[] args) {
         SortedAndRotatedArray obj = new SortedAndRotatedArray();
         int[] nums1 = {3, 4, 5, 1, 2};

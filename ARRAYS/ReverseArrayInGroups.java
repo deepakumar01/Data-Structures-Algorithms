@@ -1,4 +1,3 @@
-package ARRAYS;
 class ReverseArrayInGroups {
     static void reverseInGroups(int[] arr, int k){
         int n = arr.length;

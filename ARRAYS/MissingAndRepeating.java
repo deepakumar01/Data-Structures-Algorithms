@@ -1,8 +1,6 @@
 import java.util.ArrayList;
-
 class MissingAndRepeating {
     static ArrayList<Integer> findTwoElement(int[] arr) {
-
         // By Math Equations
         ArrayList<Integer> list = new ArrayList<>();
         int n = arr.length;
@@ -91,11 +89,9 @@ class MissingAndRepeating {
 
         
     }
-
     public static void main(String[] args) {
         int[] arr = {3, 1, 3};
         ArrayList<Integer> ans = findTwoElement(arr);
-
         System.out.println(ans.get(0) + " " + ans.get(1));
     }
 }

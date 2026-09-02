@@ -1,9 +1,7 @@
 import java.util.HashMap;
 import java.util.Map;
-
 public class MostOccurenceElementAndIndex {
     public static int[] mostOccurence(int[] arr) {
-
         int[] temp = new int[3];
         HashMap<Integer,Integer> map = new HashMap<>();
         for(int num:arr){

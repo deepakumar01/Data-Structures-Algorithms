@@ -1,11 +1,7 @@
-package ARRAYS;
-
 // import java.util.HashMap;
 // import java.util.Map;
-
 public class SingleNumber {
     public static int singleNumber(int[] nums) {
-
         //Using XOR
         int ans = 0;
         for(int i=0;i<nums.length;i++){

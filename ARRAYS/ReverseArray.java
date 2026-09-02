@@ -1,4 +1,3 @@
-package ARRAYS;
 // import java.util.Collections;
 class ReverseArray {
     static void reverseArray(int arr[]) {

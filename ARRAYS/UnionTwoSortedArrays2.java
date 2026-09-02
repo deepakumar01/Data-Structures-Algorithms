@@ -1,10 +1,7 @@
-package ARRAYS;
 import java.util.ArrayList;
 import java.util.Arrays;
 public class UnionTwoSortedArrays2 {
-
     static int[] unionArray(int[] nums1, int[] nums2) {
-
         // Using ArrayList
         ArrayList<Integer> list = new ArrayList<>();
         int i = 0, j = 0;
@@ -118,7 +115,6 @@ public class UnionTwoSortedArrays2 {
         // Arrays.copyOf(originalArray, newLength) -> It creates a new array of size newLength and copies the first newLength elements from the original array.
         // creates a new array of exactly the right size, containing only the valid unique elements.
     }
-
     public static void main(String[] args) {
         int[] nums1 = {1, 2, 3, 4, 5};
         int[] nums2 = {1, 2, 7};

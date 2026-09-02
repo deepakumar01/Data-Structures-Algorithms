@@ -1,7 +1,4 @@
-package ARRAYS;
-
 public class StockBuySell1 {
-
     static int maxProfit(int[] prices) {
         int n = prices.length;
         int profit = 0;
@@ -13,7 +10,6 @@ public class StockBuySell1 {
         }
         return profit;
     }
-
     public static void main(String[] args) {
         int prices[] = {7, 10, 1, 3, 6, 9, 2};
         System.out.println(maxProfit(prices));

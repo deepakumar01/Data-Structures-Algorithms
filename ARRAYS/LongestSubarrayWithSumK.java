@@ -1,8 +1,6 @@
 import java.util.HashMap;
 public class LongestSubarrayWithSumK {
-
     public static int longestSubarray(int[] nums, int k) {
-
         // This is Better approach using HashMap and PrefixSum for only Postive numbers and zeros
         // This is Optimal approach for Positive and negative numbers
         HashMap<Integer, Integer> map = new HashMap<>();
@@ -76,7 +74,6 @@ public class LongestSubarrayWithSumK {
         // }
         // return len;
     }
-    
     public static void main(String[] args) {
         int[] nums = {1, 2, 3, 1, 1, 1, 1};
         int k = 3;

@@ -1,9 +1,7 @@
-import java.util.ArrayList;
+//import java.util.ArrayList;
 import java.util.Arrays;
 public class MergeSortedArrayLeetcode {
-
     public static void merge(int[] nums1, int m, int[] nums2, int n) {
-
         int idx=m+n-1;
         int i=m-1;
         int j=n-1;
@@ -80,7 +78,6 @@ public class MergeSortedArrayLeetcode {
         //     nums1[idx++] = nums;
         // }
     }
-
     public static void main(String[] args) {
         int[] nums1 = {1, 2, 3, 0, 0, 0};
         int m = 3;

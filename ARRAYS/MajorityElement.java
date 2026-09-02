@@ -1,9 +1,7 @@
 // import java.util.HashMap;
 // import java.util.Map;
-
 public class MajorityElement {
     static int majorityElement(int[] nums) {
-
         // Optimal approach using Moore's Voting Algorithm
         int n = nums.length;
         // Count variable
