@@ -86,8 +86,6 @@ class MissingAndRepeating {
         // list.add(repeating);
         // list.add(missing);
         // return list;
-
-        
     }
     public static void main(String[] args) {
         int[] arr = {3, 1, 3};

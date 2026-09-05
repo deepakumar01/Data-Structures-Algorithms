@@ -1,4 +1,3 @@
-
 class MaxConsecutiveBit01{
     static int maxConsecBits(int[] arr) {
         int count = 1;

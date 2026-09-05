@@ -8,7 +8,6 @@ public class LongestSubarrayWithSumK {
         int maxLen = 0;
         for (int i = 0; i < nums.length; i++) {
             prefixSum += nums[i];
-            // Subarray from index 0 to i
             if (prefixSum == k) {
                 maxLen = i + 1;
             }
