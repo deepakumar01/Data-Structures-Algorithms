@@ -4,7 +4,6 @@ public class IntersectionOfTwoArrays {
 
     public static int[] intersection(int[] nums1, int[] nums2) {
         
-
         // My brute force approach using Arrays.sort, Visited array, ArrayList and HashSet
         // Arrays.sort(nums1);
         // Arrays.sort(nums2);
