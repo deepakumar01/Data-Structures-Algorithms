@@ -30,6 +30,7 @@ class SumOfSubArrays{
         // }
         // return sum;
     }
+    
     public static void main(String[] args) {
         int[] arr = {1, 4, 5, 3, 2};
         System.out.println(subarraySum(arr));
